@@ -1,0 +1,11 @@
+Name,Type 1,Type 2,HP,Attack,Defense,Speed
+Bulbasaur,Grass,Poison,45,49,49,45
+Charmander,Fire,,39,52,43,65
+Squirtle,Water,,44,48,65,43
+Pikachu,Electric,,35,55,40,90
+Jigglypuff,Normal,Fairy,115,45,20,20
+Gengar,Ghost,Poison,60,65,60,110
+Snorlax,Normal,,160,110,65,30
+Dragonite,Dragon,Flying,91,134,95,80
+Mewtwo,Psychic,,106,110,90,130
+Lucario,Fighting,Steel,70,110,70,90
